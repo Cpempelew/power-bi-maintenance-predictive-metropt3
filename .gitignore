@@ -1,0 +1,35 @@
+﻿# Power BI
+~$*.pbix
+~$*.pbit
+*.pbix.tmp
+*.log
+*.bak
+*.tmp
+*.cache
+
+# Windows
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# OneDrive
+OneDriveTemp/
+~$*
+
+# Données volumineuses et archives
+*.csv
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.tgz
+*.dat
+*.bak
+*.old
+*.cache
+
+# Sensible
+*.env
+*.credentials
+*.key
+*.pem
