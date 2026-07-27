@@ -52,7 +52,7 @@ Ouvrez le PDF dans `docs/` pour visualiser le rendu final, puis ouvrez le fichie
 
 ## Auteur
 
-- **Cpempelew** (GitHub)
+- **Adam BENADDI**
 
 ## Dataset public
 
